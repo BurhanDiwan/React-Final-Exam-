@@ -1,0 +1,49 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Alice Johnson",
+      "rollNumber": "101",
+      "class": "10-A",
+      "email": "alice.j@example.com",
+      "gender": "Female",
+      "address": "124 Main St, Cityville"
+    },
+    {
+      "id": "2",
+      "name": "Bob Smith",
+      "rollNumber": "102",
+      "class": "10-B",
+      "email": "bob.s@example.com",
+      "gender": "Male",
+      "address": "456 Oak Ave, Townsville"
+    },
+    {
+      "id": "3",
+      "name": "Charlie Brown",
+      "rollNumber": "103",
+      "class": "9-A",
+      "email": "charlie.b@example.com",
+      "gender": "Male",
+      "address": "789 Pine Rd, Metrocity"
+    },
+    {
+      "id": "4",
+      "name": "Diana Prince",
+      "rollNumber": "104",
+      "class": "10-A",
+      "email": "diana.p@example.com",
+      "gender": "Female",
+      "address": "321 Cedar St, Gateway"
+    },
+    {
+      "id": "5",
+      "name": "Ethan Hunt",
+      "rollNumber": "105",
+      "class": "9-B",
+      "email": "ethan.h@example.com",
+      "gender": "Male",
+      "address": "555 Mission Blvd, Tech City"
+    }
+  ]
+}
